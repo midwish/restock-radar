@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restock Radar</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Restock Radar</h1>
+      <p id="date"></p>
+    </div>
+    <button id="run">Run report again</button>
+  </header>
+  <p id="message" role="status"></p>
+
+  <main id="main" hidden>
+    <section class="brief">
+      <div class="section-top">
+        <h2 id="headline"></h2>
+        <button id="language" lang="zh-CN">中文</button>
+      </div>
+      <ol id="brief-items"></ol>
+      <div id="left-out" hidden><h3></h3><ul></ul></div>
+      <p class="note" id="written-by"></p>
+    </section>
+
+    <dl class="tiles" id="tiles"></dl>
+
+    <section>
+      <div class="section-top">
+        <h2>What to reorder</h2>
+        <a id="download" href="/api/orders.csv" hidden>Download approved orders</a>
+      </div>
+      <div class="scroll"><table id="stock"></table></div>
+      <button id="show-all">Show all products</button>
+    </section>
+
+    <section>
+      <div class="section-top">
+        <h2>Units sold per week, and the next 6 weeks</h2>
+        <label>Product <select id="product"></select></label>
+      </div>
+      <div class="chart" id="forecast-chart"></div>
+      <p class="note" id="forecast-note"></p>
+    </section>
+
+    <section>
+      <h2>Revenue per week by channel</h2>
+      <div class="legend" id="channel-legend"></div>
+      <div class="chart" id="revenue-chart"></div>
+      <details><summary>Show as a table</summary><div class="scroll"><table id="revenue-table"></table></div></details>
+    </section>
+
+    <section>
+      <h2>Ads, last <span id="ad-days"></span> days</h2>
+      <p class="note">Ad cost share is what you spend on ads for every $100 of ad sales. Above break-even, each ad sale loses money.</p>
+      <div class="scroll"><table id="ads"></table></div>
+    </section>
+
+    <section class="small">
+      <details><summary>How good is the forecast?</summary><div class="scroll"><table id="methods"></table></div>
+        <p class="note">Average miss per product when predicting 42 days, tested on past sales. Lower is better.</p></details>
+      <details><summary>Best sellers, last 28 days</summary><div class="scroll"><table id="ranks"></table></div></details>
+      <details><summary>Skipped rows in the sales files (<span id="problem-count"></span>)</summary><div class="scroll"><table id="problems"></table></div></details>
+    </section>
+  </main>
+  <div id="tooltip" hidden></div>
+  <script src="/app.js"></script>
+</body>
+</html>

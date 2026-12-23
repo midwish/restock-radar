@@ -1,0 +1,10 @@
+{
+  "leadTimeDays": 28,
+  "coverDays": 14,
+  "casePack": 12,
+  "safetyFactor": 1.28,
+  "overstockDays": 180,
+  "adWindowDays": 14,
+  "minAdSpendToFlag": 50,
+  "channelFees": { "Amazon": 0.15, "TikTok Shop": 0.08, "Faire": 0.15, "Shopify": 0.03 }
+}

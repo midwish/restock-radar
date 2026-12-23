@@ -1,0 +1,695 @@
+[
+  {
+    "headline_en": "Salt Cedar runs out first, and 2 listings need checking today.",
+    "headline_zh": "Salt Cedar 最先断货，今天还需检查 2 个商品页面。",
+    "items": [
+      {
+        "fact_ids": [
+          "stock-TW-SC-30",
+          "ad-TW-SC-30-Amazon"
+        ],
+        "en": "Salt Cedar Eau de Parfum 30 ml has 35 units left and should run out around Jan 2, and a new order takes 28 days. Suggested order: 72 units. Consider pausing Amazon ads, which spent $232 in the last 14 days.",
+        "zh": "Salt Cedar Eau de Parfum 30 ml 剩余 35 件，预计1月2日左右售罄，新订单需要 28 天到货。建议订购 72 件。建议考虑暂停 Amazon 广告，最近14天花费 $232。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-NO-12",
+          "ad-TW-NO-12-TikTok-Shop"
+        ],
+        "en": "Night Orchid Travel Spray 12 ml has 100 units left and should run out around Jan 11. Suggested order: 108 units. Consider pausing TikTok Shop ads, which spent $138 in the last 14 days.",
+        "zh": "Night Orchid Travel Spray 12 ml 剩余 100 件，预计1月11日左右售罄。建议订购 108 件。建议考虑暂停 TikTok Shop 广告，最近14天花费 $138。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-PE-06",
+          "ad-TW-PE-06-TikTok-Shop"
+        ],
+        "en": "Plum Ember Roll-On 6 ml sold 2 units on TikTok Shop in the last 7 days, when about 12 were expected. Check if the listing is down, then decide on its TikTok Shop ads, which spent $93 in the last 14 days.",
+        "zh": "Plum Ember Roll-On 6 ml 最近7天在 TikTok Shop 只售出 2 件，预计约 12 件。请先检查商品页面是否已下架，再决定其 TikTok Shop 广告（最近14天花费 $93）。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-SL-12"
+        ],
+        "en": "Sun Linen Travel Spray 12 ml sold 0 units on Amazon in the last 7 days, when about 10 were expected. Check if the listing is down.",
+        "zh": "Sun Linen Travel Spray 12 ml 最近7天在 Amazon 只售出 0 件，预计约 10 件。请检查商品页面是否已下架。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-VR-06"
+        ],
+        "en": "Order 108 units of Velvet Rye Roll-On 6 ml to stay in stock; it has 150 units left.",
+        "zh": "请订购 108 件 Velvet Rye Roll-On 6 ml 以免缺货，目前剩余 150 件。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-FH-12-Amazon"
+        ],
+        "en": "Amazon ads for Fig Harbor Travel Spray 12 ml lost $55 in the last 14 days. Ads cost 118% of ad sales, against a break-even of 64%.",
+        "zh": "Fig Harbor Travel Spray 12 ml 的 Amazon 广告最近14天亏损 $55。广告费占广告销售额的 118%，盈亏平衡点为 64%。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-SL-30-TikTok-Shop"
+        ],
+        "en": "TikTok Shop ads for Sun Linen Eau de Parfum 30 ml lost $32 in the last 14 days. Ads cost 97% of ad sales, against a break-even of 69%.",
+        "zh": "Sun Linen Eau de Parfum 30 ml 的 TikTok Shop 广告最近14天亏损 $32。广告费占广告销售额的 97%，盈亏平衡点为 69%。"
+      }
+    ],
+    "writtenBy": "anthropic",
+    "attempts": 2,
+    "rejected": [
+      "English headline: write \"two\" as digits, or leave it out."
+    ],
+    "leftOut": [
+      {
+        "id": "gap-TikTok-Shop-2026-12-16",
+        "priority": "watch",
+        "en": "The TikTok Shop file has no sales for Dec 16, so last week's TikTok Shop total is probably too low.",
+        "zh": "TikTok Shop 文件缺少12月16日的销售数据，因此上周该渠道的总额可能偏低。"
+      }
+    ]
+  },
+  {
+    "headline_en": "Salt Cedar needs an order now, and some listings may be down.",
+    "headline_zh": "Salt Cedar 需要立即订货，部分商品页面可能已下架。",
+    "items": [
+      {
+        "fact_ids": [
+          "stock-TW-SC-30",
+          "ad-TW-SC-30-Amazon"
+        ],
+        "en": "Order 72 Salt Cedar Eau de Parfum 30 ml now: it runs out around Jan 2 and a new order takes 28 days, leaving about 16 days without stock. Amazon ads spent $232 in 14 days, so consider pausing them.",
+        "zh": "请立即订购 72 件 Salt Cedar Eau de Parfum 30 ml：预计1月2日左右售罄，新订单需要 28 天到货，预计缺货约 16 天。Amazon 广告最近14天花费 $232，建议考虑暂停。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-NO-12",
+          "ad-TW-NO-12-TikTok-Shop"
+        ],
+        "en": "Order 108 Night Orchid Travel Spray 12 ml now: it runs out around Jan 11 and a new order takes 28 days, leaving about 7 days without stock. TikTok Shop ads spent $138 in 14 days, so consider pausing them.",
+        "zh": "请立即订购 108 件 Night Orchid Travel Spray 12 ml：预计1月11日左右售罄，新订单需要 28 天到货，预计缺货约 7 天。TikTok Shop 广告最近14天花费 $138，建议考虑暂停。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-PE-06",
+          "ad-TW-PE-06-TikTok-Shop"
+        ],
+        "en": "Check if the Plum Ember Roll-On 6 ml listing is down: it sold 2 units on TikTok Shop in 7 days, about 12 were expected. Its TikTok Shop ads are still running and cost $93 in 14 days.",
+        "zh": "请先检查 Plum Ember Roll-On 6 ml 商品页面是否已下架：最近7天在 TikTok Shop 只售出 2 件，预计约 12 件。其 TikTok Shop 广告仍在投放，最近14天花费 $93。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-SL-12"
+        ],
+        "en": "Check if the Sun Linen Travel Spray 12 ml listing is down: it sold 0 units on Amazon in 7 days, about 10 were expected.",
+        "zh": "请检查 Sun Linen Travel Spray 12 ml 商品页面是否已下架：最近7天在 Amazon 售出 0 件，预计约 10 件。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-VR-06"
+        ],
+        "en": "Order 108 Velvet Rye Roll-On 6 ml now to stay in stock; 150 units are left.",
+        "zh": "请现在订购 108 件 Velvet Rye Roll-On 6 ml 以免缺货；目前剩余 150 件。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-FH-12-Amazon"
+        ],
+        "en": "Fig Harbor Travel Spray 12 ml Amazon ads lost $55 in 14 days: ads cost 118% of ad sales, against a 64% break-even.",
+        "zh": "Fig Harbor Travel Spray 12 ml 的 Amazon 广告最近14天亏损 $55：广告费占广告销售额的 118%，盈亏平衡点为 64%。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-SL-30-TikTok-Shop"
+        ],
+        "en": "Sun Linen Eau de Parfum 30 ml TikTok Shop ads lost $32 in 14 days: ads cost 97% of ad sales, against a 69% break-even.",
+        "zh": "Sun Linen Eau de Parfum 30 ml 的 TikTok Shop 广告最近14天亏损 $32：广告费占广告销售额的 97%，盈亏平衡点为 69%。"
+      }
+    ],
+    "writtenBy": "anthropic",
+    "attempts": 1,
+    "rejected": [],
+    "leftOut": [
+      {
+        "id": "gap-TikTok-Shop-2026-12-16",
+        "priority": "watch",
+        "en": "The TikTok Shop file has no sales for Dec 16, so last week's TikTok Shop total is probably too low.",
+        "zh": "TikTok Shop 文件缺少12月16日的销售数据，因此上周该渠道的总额可能偏低。"
+      }
+    ]
+  },
+  {
+    "headline_en": "Salt Cedar runs out first, so order it now.",
+    "headline_zh": "Salt Cedar 最先售罄，请立即订货。",
+    "items": [
+      {
+        "fact_ids": [
+          "stock-TW-SC-30",
+          "ad-TW-SC-30-Amazon"
+        ],
+        "en": "Order 72 units of Salt Cedar Eau de Parfum 30 ml now: 35 are left, it runs out around Jan 2, and a new order takes 28 days. Consider pausing its Amazon ads, which spent $232 in the last 14 days.",
+        "zh": "请现在订购 72 件 Salt Cedar Eau de Parfum 30 ml：剩余 35 件，预计1月2日左右售罄，新订单需要 28 天到货。建议考虑暂停其 Amazon 广告，最近14天已花费 $232。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-NO-12",
+          "ad-TW-NO-12-TikTok-Shop"
+        ],
+        "en": "Order 108 units of Night Orchid Travel Spray 12 ml now: 100 are left, it runs out around Jan 11, and a new order takes 28 days. Consider pausing its TikTok Shop ads, which spent $138 in the last 14 days.",
+        "zh": "请现在订购 108 件 Night Orchid Travel Spray 12 ml：剩余 100 件，预计1月11日左右售罄，新订单需要 28 天到货。建议考虑暂停其 TikTok Shop 广告，最近14天已花费 $138。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-PE-06",
+          "ad-TW-PE-06-TikTok-Shop"
+        ],
+        "en": "Check whether the Plum Ember Roll-On 6 ml TikTok Shop listing is down, since it sold 2 units in 7 days against about 12 expected. Its TikTok Shop ads are still running and cost $93 in the last 14 days.",
+        "zh": "请检查 Plum Ember Roll-On 6 ml 在 TikTok Shop 的商品页面是否已下架，最近7天只售出 2 件，预计约 12 件。其 TikTok Shop 广告仍在投放，最近14天花费 $93。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-SL-12"
+        ],
+        "en": "Check whether the Sun Linen Travel Spray 12 ml Amazon listing is down, since it sold 0 units in 7 days against about 10 expected.",
+        "zh": "请检查 Sun Linen Travel Spray 12 ml 在 Amazon 的商品页面是否已下架，最近7天售出 0 件，预计约 10 件。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-VR-06"
+        ],
+        "en": "Order 108 units of Velvet Rye Roll-On 6 ml now to stay in stock; 150 are left.",
+        "zh": "请现在订购 108 件 Velvet Rye Roll-On 6 ml 以免缺货，目前剩余 150 件。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-FH-12-Amazon"
+        ],
+        "en": "Amazon ads for Fig Harbor Travel Spray 12 ml lost $55 in the last 14 days, with ads costing 118% of ad sales against a 64% break-even.",
+        "zh": "Fig Harbor Travel Spray 12 ml 的 Amazon 广告最近14天亏损 $55，广告费占广告销售额的 118%，盈亏平衡点为 64%。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-SL-30-TikTok-Shop"
+        ],
+        "en": "TikTok Shop ads for Sun Linen Eau de Parfum 30 ml lost $32 in the last 14 days, with ads costing 97% of ad sales against a 69% break-even.",
+        "zh": "Sun Linen Eau de Parfum 30 ml 的 TikTok Shop 广告最近14天亏损 $32，广告费占广告销售额的 97%，盈亏平衡点为 69%。"
+      }
+    ],
+    "writtenBy": "anthropic",
+    "attempts": 1,
+    "rejected": [],
+    "leftOut": [
+      {
+        "id": "gap-TikTok-Shop-2026-12-16",
+        "priority": "watch",
+        "en": "The TikTok Shop file has no sales for Dec 16, so last week's TikTok Shop total is probably too low.",
+        "zh": "TikTok Shop 文件缺少12月16日的销售数据，因此上周该渠道的总额可能偏低。"
+      }
+    ]
+  },
+  {
+    "headline_en": "Salt Cedar and Night Orchid need orders now, and some listings may be down.",
+    "headline_zh": "Salt Cedar 和 Night Orchid 需要立即下单，部分商品页面可能已下架。",
+    "items": [
+      {
+        "fact_ids": [
+          "stock-TW-SC-30",
+          "ad-TW-SC-30-Amazon"
+        ],
+        "en": "Order 72 units of Salt Cedar Eau de Parfum 30 ml now, since it has 35 left and should run out around Jan 2. Its Amazon ads spent $232 in the last 14 days while it is about to run out, so consider pausing them.",
+        "zh": "请现在订购 72 件 Salt Cedar Eau de Parfum 30 ml，因为剩余 35 件，预计1月2日左右售罄。它的 Amazon 广告最近14天在即将售罄时仍花费 $232，建议考虑暂停。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-NO-12",
+          "ad-TW-NO-12-TikTok-Shop"
+        ],
+        "en": "Order 108 units of Night Orchid Travel Spray 12 ml now, since it should run out around Jan 11 and a new order takes 28 days. Its TikTok Shop ads spent $138 in the last 14 days, so consider pausing them.",
+        "zh": "请现在订购 108 件 Night Orchid Travel Spray 12 ml，因为预计1月11日左右售罄，新订单需要 28 天到货。它的 TikTok Shop 广告最近14天仍花费 $138，建议考虑暂停。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-PE-06",
+          "ad-TW-PE-06-TikTok-Shop"
+        ],
+        "en": "Check first if the Plum Ember Roll-On 6 ml listing on TikTok Shop is down, since it sold 2 units in 7 days when about 12 were expected. Its TikTok Shop ads still spent $93 in the last 14 days.",
+        "zh": "请先检查 Plum Ember Roll-On 6 ml 在 TikTok Shop 的商品页面是否已下架，因为最近7天只售出 2 件，预计约 12 件。它的 TikTok Shop 广告最近14天仍花费 $93。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-SL-12"
+        ],
+        "en": "Check if the Sun Linen Travel Spray 12 ml listing on Amazon is down, since it sold 0 units in 7 days when about 10 were expected.",
+        "zh": "请检查 Sun Linen Travel Spray 12 ml 在 Amazon 的商品页面是否已下架，因为最近7天售出 0 件，预计约 10 件。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-VR-06"
+        ],
+        "en": "Order 108 units of Velvet Rye Roll-On 6 ml now to stay in stock, though 150 units are still left.",
+        "zh": "请现在订购 108 件 Velvet Rye Roll-On 6 ml 以免缺货，目前仍剩余 150 件。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-FH-12-Amazon"
+        ],
+        "en": "Fig Harbor Travel Spray 12 ml Amazon ads lost $55 in the last 14 days. Ads cost 118% of ad sales, and break-even is 64%.",
+        "zh": "Fig Harbor Travel Spray 12 ml 的 Amazon 广告最近14天亏损 $55。广告费占广告销售额的 118%，盈亏平衡点为 64%。"
+      },
+      {
+        "fact_ids": [
+          "gap-TikTok-Shop-2026-12-16"
+        ],
+        "en": "The TikTok Shop file has no sales for Dec 16, so last week's TikTok Shop total is probably too low.",
+        "zh": "TikTok Shop 文件缺少12月16日的销售数据，因此上周该渠道的总额可能偏低。"
+      }
+    ],
+    "writtenBy": "anthropic",
+    "attempts": 1,
+    "rejected": [],
+    "leftOut": [
+      {
+        "id": "ad-TW-SL-30-TikTok-Shop",
+        "priority": "watch",
+        "en": "TikTok Shop ads for Sun Linen Eau de Parfum 30 ml lost $32 in the last 14 days. Ads cost 97% of ad sales, and break-even is 69%.",
+        "zh": "Sun Linen Eau de Parfum 30 ml 的 TikTok Shop 广告最近14天亏损 $32。广告费占广告销售额的 97%，盈亏平衡点为 69%。"
+      }
+    ]
+  },
+  {
+    "headline_en": "Salt Cedar needs an order first, and listings need checking.",
+    "headline_zh": "Salt Cedar 需要先订货，商品页面也需要检查。",
+    "items": [
+      {
+        "fact_ids": [
+          "stock-TW-SC-30",
+          "ad-TW-SC-30-Amazon"
+        ],
+        "en": "Order 72 units of Salt Cedar Eau de Parfum 30 ml first: it runs out around Jan 2, and restock takes 28 days, so expect about 16 days without stock. Consider pausing its Amazon ads, which spent $232 in the last 14 days.",
+        "zh": "请先订购 72 件 Salt Cedar Eau de Parfum 30 ml：预计1月2日左右售罄，补货需要 28 天，预计缺货约 16 天。建议考虑暂停其 Amazon 广告，最近14天已花费 $232。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-NO-12",
+          "ad-TW-NO-12-TikTok-Shop"
+        ],
+        "en": "Order 108 units of Night Orchid Travel Spray 12 ml: it runs out around Jan 11, and restock takes 28 days, so expect about 7 days without stock. Consider pausing its TikTok Shop ads, which spent $138 in the last 14 days.",
+        "zh": "请订购 108 件 Night Orchid Travel Spray 12 ml：预计1月11日左右售罄，补货需要 28 天，预计缺货约 7 天。建议考虑暂停其 TikTok Shop 广告，最近14天已花费 $138。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-PE-06",
+          "ad-TW-PE-06-TikTok-Shop"
+        ],
+        "en": "Check whether the Plum Ember Roll-On 6 ml TikTok Shop listing is down: it sold 2 units in the last 7 days, when about 12 were expected. Its TikTok Shop ads still spent $93 in the last 14 days, so review them.",
+        "zh": "请检查 Plum Ember Roll-On 6 ml 的 TikTok Shop 商品页面是否已下架：最近7天只售出 2 件，预计约 12 件。其 TikTok Shop 广告最近14天仍花费 $93，请检查广告。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-SL-12"
+        ],
+        "en": "Check whether the Sun Linen Travel Spray 12 ml Amazon listing is down: it sold 0 units in the last 7 days, when about 10 were expected.",
+        "zh": "请检查 Sun Linen Travel Spray 12 ml 的 Amazon 商品页面是否已下架：最近7天售出 0 件，预计约 10 件。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-VR-06"
+        ],
+        "en": "Order 108 units of Velvet Rye Roll-On 6 ml now to stay in stock; 150 units are left.",
+        "zh": "请现在订购 108 件 Velvet Rye Roll-On 6 ml 以免缺货；目前剩余 150 件。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-FH-12-Amazon"
+        ],
+        "en": "Consider reviewing the Fig Harbor Travel Spray 12 ml Amazon ads, which lost $55 in the last 14 days: ad cost was 118% of ad sales, against a 64% break-even.",
+        "zh": "建议考虑检查 Fig Harbor Travel Spray 12 ml 的 Amazon 广告，最近14天亏损 $55：广告费占广告销售额的 118%，盈亏平衡点为 64%。"
+      },
+      {
+        "fact_ids": [
+          "gap-TikTok-Shop-2026-12-16"
+        ],
+        "en": "The TikTok Shop file has no sales for Dec 16, so last week's TikTok Shop total is probably too low.",
+        "zh": "TikTok Shop 文件缺少12月16日的销售数据，因此上周该渠道的总额可能偏低。"
+      }
+    ],
+    "writtenBy": "anthropic",
+    "attempts": 2,
+    "rejected": [
+      "English headline: write \"two\" as digits, or leave it out."
+    ],
+    "leftOut": [
+      {
+        "id": "ad-TW-SL-30-TikTok-Shop",
+        "priority": "watch",
+        "en": "TikTok Shop ads for Sun Linen Eau de Parfum 30 ml lost $32 in the last 14 days. Ads cost 97% of ad sales, and break-even is 69%.",
+        "zh": "Sun Linen Eau de Parfum 30 ml 的 TikTok Shop 广告最近14天亏损 $32。广告费占广告销售额的 97%，盈亏平衡点为 69%。"
+      }
+    ]
+  },
+  {
+    "headline_en": "Salt Cedar and Night Orchid will run out before new stock arrives.",
+    "headline_zh": "Salt Cedar 和 Night Orchid 在新货到达前会缺货。",
+    "items": [
+      {
+        "fact_ids": [
+          "stock-TW-SC-30",
+          "ad-TW-SC-30-Amazon"
+        ],
+        "en": "Salt Cedar Eau de Parfum 30 ml has 35 units left, runs out around Jan 2 and may be without stock for about 16 days; suggested order: 72 units. Consider pausing its Amazon ads, which spent $232 in the last 14 days.",
+        "zh": "Salt Cedar Eau de Parfum 30 ml 剩余 35 件，预计1月2日左右售罄，可能缺货约 16 天；建议订购 72 件。建议考虑暂停其 Amazon 广告，最近14天已花费 $232。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-NO-12",
+          "ad-TW-NO-12-TikTok-Shop"
+        ],
+        "en": "Night Orchid Travel Spray 12 ml has 100 units left, runs out around Jan 11 and may be without stock for about 7 days; suggested order: 108 units. Consider pausing its TikTok Shop ads, which spent $138 in the last 14 days.",
+        "zh": "Night Orchid Travel Spray 12 ml 剩余 100 件，预计1月11日左右售罄，可能缺货约 7 天；建议订购 108 件。建议考虑暂停其 TikTok Shop 广告，最近14天已花费 $138。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-SL-12"
+        ],
+        "en": "Sun Linen Travel Spray 12 ml sold 0 units on Amazon in the last 7 days, when about 10 were expected. Check if the listing is down.",
+        "zh": "Sun Linen Travel Spray 12 ml 最近7天在 Amazon 只售出 0 件，预计约 10 件。请检查商品页面是否已下架。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-PE-06",
+          "ad-TW-PE-06-TikTok-Shop"
+        ],
+        "en": "Plum Ember Roll-On 6 ml sold 2 units on TikTok Shop in the last 7 days, when about 12 were expected. Check if the listing is down first, since its TikTok Shop ads still ran and cost $93 in the last 14 days.",
+        "zh": "Plum Ember Roll-On 6 ml 最近7天在 TikTok Shop 只售出 2 件，预计约 12 件。请先检查商品页面是否已下架；其 TikTok Shop 广告仍在投放，最近14天花费 $93。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-VR-06"
+        ],
+        "en": "Order 108 units of Velvet Rye Roll-On 6 ml now to stay in stock; it has 150 units left.",
+        "zh": "请现在订购 108 件 Velvet Rye Roll-On 6 ml，以免缺货。目前剩余 150 件。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-FH-12-Amazon"
+        ],
+        "en": "Amazon ads for Fig Harbor Travel Spray 12 ml lost $55 in the last 14 days. Ads cost 118% of ad sales, and break-even is 64%.",
+        "zh": "Fig Harbor Travel Spray 12 ml 的 Amazon 广告最近14天亏损 $55。广告费占广告销售额的 118%，盈亏平衡点为 64%。"
+      },
+      {
+        "fact_ids": [
+          "gap-TikTok-Shop-2026-12-16"
+        ],
+        "en": "The TikTok Shop file has no sales for Dec 16, so last week's TikTok Shop total is probably too low.",
+        "zh": "TikTok Shop 文件缺少12月16日的销售数据，因此上周该渠道的总额可能偏低。"
+      }
+    ],
+    "writtenBy": "anthropic",
+    "attempts": 1,
+    "rejected": [],
+    "leftOut": [
+      {
+        "id": "ad-TW-SL-30-TikTok-Shop",
+        "priority": "watch",
+        "en": "TikTok Shop ads for Sun Linen Eau de Parfum 30 ml lost $32 in the last 14 days. Ads cost 97% of ad sales, and break-even is 69%.",
+        "zh": "Sun Linen Eau de Parfum 30 ml 的 TikTok Shop 广告最近14天亏损 $32。广告费占广告销售额的 97%，盈亏平衡点为 69%。"
+      }
+    ]
+  },
+  {
+    "headline_en": "Salt Cedar runs out first and needs a reorder soon.",
+    "headline_zh": "Salt Cedar 最先售罄，需尽快考虑补货。",
+    "items": [
+      {
+        "fact_ids": [
+          "stock-TW-SC-30",
+          "ad-TW-SC-30-Amazon"
+        ],
+        "en": "Salt Cedar Eau de Parfum 30 ml has 35 units left and runs out around Jan 2; suggested order 72 units. Amazon ads spent $232 in 14 days while it sells out, so consider pausing them.",
+        "zh": "Salt Cedar Eau de Parfum 30 ml 剩余 35 件，预计1月2日左右售罄；建议订购 72 件。即将售罄时 Amazon 广告最近14天仍花费 $232，建议考虑暂停。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-NO-12",
+          "ad-TW-NO-12-TikTok-Shop"
+        ],
+        "en": "Night Orchid Travel Spray 12 ml has 100 units left and runs out around Jan 11; suggested order 108 units. TikTok Shop ads spent $138 in 14 days while it sells out, so consider pausing them.",
+        "zh": "Night Orchid Travel Spray 12 ml 剩余 100 件，预计1月11日左右售罄；建议订购 108 件。即将售罄时 TikTok Shop 广告最近14天仍花费 $138，建议考虑暂停。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-PE-06",
+          "ad-TW-PE-06-TikTok-Shop"
+        ],
+        "en": "Plum Ember Roll-On 6 ml sold only 2 units on TikTok Shop in 7 days, versus about 12 expected; check if the listing is down first. Its TikTok Shop ads are still running and spent $93 in 14 days.",
+        "zh": "Plum Ember Roll-On 6 ml 最近7天在 TikTok Shop 只售出 2 件，预计约 12 件；请先检查商品页面是否已下架。其 TikTok Shop 广告仍在投放，最近14天花费 $93。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-SL-12"
+        ],
+        "en": "Sun Linen Travel Spray 12 ml sold 0 units on Amazon in 7 days, versus about 10 expected. Check if the listing is down.",
+        "zh": "Sun Linen Travel Spray 12 ml 最近7天在 Amazon 售出 0 件，预计约 10 件。请检查商品页面是否已下架。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-VR-06"
+        ],
+        "en": "Order 108 units of Velvet Rye Roll-On 6 ml now to stay in stock; 150 units are left.",
+        "zh": "请现在订购 108 件 Velvet Rye Roll-On 6 ml 以免缺货；目前剩余 150 件。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-FH-12-Amazon"
+        ],
+        "en": "Amazon ads for Fig Harbor Travel Spray 12 ml lost $55 in 14 days; ads cost 118% of ad sales, against a 64% break-even.",
+        "zh": "Fig Harbor Travel Spray 12 ml 的 Amazon 广告最近14天亏损 $55；广告费占广告销售额的 118%，盈亏平衡点为 64%。"
+      },
+      {
+        "fact_ids": [
+          "gap-TikTok-Shop-2026-12-16"
+        ],
+        "en": "The TikTok Shop file has no sales for Dec 16, so last week's TikTok Shop total is probably too low.",
+        "zh": "TikTok Shop 文件缺少12月16日的销售数据，因此上周该渠道的总额可能偏低。"
+      }
+    ],
+    "writtenBy": "anthropic",
+    "attempts": 1,
+    "rejected": [],
+    "leftOut": [
+      {
+        "id": "ad-TW-SL-30-TikTok-Shop",
+        "priority": "watch",
+        "en": "TikTok Shop ads for Sun Linen Eau de Parfum 30 ml lost $32 in the last 14 days. Ads cost 97% of ad sales, and break-even is 69%.",
+        "zh": "Sun Linen Eau de Parfum 30 ml 的 TikTok Shop 广告最近14天亏损 $32。广告费占广告销售额的 97%，盈亏平衡点为 69%。"
+      }
+    ]
+  },
+  {
+    "headline_en": "Salt Cedar and Night Orchid need orders soon, and some listings may be down.",
+    "headline_zh": "Salt Cedar 和 Night Orchid 需尽快订货，部分商品页面可能已下架。",
+    "items": [
+      {
+        "fact_ids": [
+          "stock-TW-SC-30",
+          "ad-TW-SC-30-Amazon"
+        ],
+        "en": "Order 72 units of Salt Cedar Eau de Parfum 30 ml first: 35 are left and it runs out around Jan 2, with about 16 days without stock after a 28-day order. Consider pausing its Amazon ads, which spent $232 in the last 14 days.",
+        "zh": "请先订购 72 件 Salt Cedar Eau de Parfum 30 ml：剩余 35 件，预计1月2日左右售罄，新订单需 28 天到货，预计缺货约 16 天。建议考虑暂停其 Amazon 广告，最近14天已花费 $232。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-NO-12",
+          "ad-TW-NO-12-TikTok-Shop"
+        ],
+        "en": "Order 108 units of Night Orchid Travel Spray 12 ml: 100 are left and it runs out around Jan 11, with about 7 days without stock after a 28-day order. Consider pausing its TikTok Shop ads, which spent $138 in the last 14 days.",
+        "zh": "请订购 108 件 Night Orchid Travel Spray 12 ml：剩余 100 件，预计1月11日左右售罄，新订单需 28 天到货，预计缺货约 7 天。建议考虑暂停其 TikTok Shop 广告，最近14天已花费 $138。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-PE-06",
+          "ad-TW-PE-06-TikTok-Shop"
+        ],
+        "en": "Check first whether the Plum Ember Roll-On 6 ml listing on TikTok Shop is down: it sold 2 units in 7 days, against about 12 expected. Its TikTok Shop ads are still running and spent $93 in 14 days while sales have almost stopped.",
+        "zh": "请先检查 Plum Ember Roll-On 6 ml 在 TikTok Shop 的商品页面是否已下架：最近7天只售出 2 件，预计约 12 件。其 TikTok Shop 广告仍在投放，最近14天花费 $93，而出单几乎已停止。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-SL-12"
+        ],
+        "en": "Check whether the Sun Linen Travel Spray 12 ml listing on Amazon is down: it sold 0 units in 7 days, against about 10 expected.",
+        "zh": "请检查 Sun Linen Travel Spray 12 ml 在 Amazon 的商品页面是否已下架：最近7天售出 0 件，预计约 10 件。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-FH-12-Amazon"
+        ],
+        "en": "Amazon ads for Fig Harbor Travel Spray 12 ml lost $55 in the last 14 days, with ads costing 118% of ad sales against a 64% break-even.",
+        "zh": "Fig Harbor Travel Spray 12 ml 的 Amazon 广告最近14天亏损 $55，广告费占广告销售额的 118%，盈亏平衡点为 64%。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-VR-06"
+        ],
+        "en": "Order 108 units of Velvet Rye Roll-On 6 ml now to stay in stock; 150 are left.",
+        "zh": "请现在订购 108 件 Velvet Rye Roll-On 6 ml，以免缺货；目前剩余 150 件。"
+      },
+      {
+        "fact_ids": [
+          "gap-TikTok-Shop-2026-12-16"
+        ],
+        "en": "The TikTok Shop file has no sales for Dec 16, so last week's TikTok Shop total is probably too low.",
+        "zh": "TikTok Shop 文件缺少12月16日的销售数据，因此上周该渠道的总额可能偏低。"
+      }
+    ],
+    "writtenBy": "anthropic",
+    "attempts": 1,
+    "rejected": [],
+    "leftOut": [
+      {
+        "id": "ad-TW-SL-30-TikTok-Shop",
+        "priority": "watch",
+        "en": "TikTok Shop ads for Sun Linen Eau de Parfum 30 ml lost $32 in the last 14 days. Ads cost 97% of ad sales, and break-even is 69%.",
+        "zh": "Sun Linen Eau de Parfum 30 ml 的 TikTok Shop 广告最近14天亏损 $32。广告费占广告销售额的 97%，盈亏平衡点为 69%。"
+      }
+    ]
+  },
+  {
+    "headline_en": "Salt Cedar must be reordered first, and some listings have nearly stopped selling.",
+    "headline_zh": "Salt Cedar 需要优先补货，部分商品已几乎停止出单。",
+    "items": [
+      {
+        "fact_ids": [
+          "stock-TW-SC-30",
+          "ad-TW-SC-30-Amazon"
+        ],
+        "en": "Salt Cedar Eau de Parfum 30 ml: suggested order 72 units first, since it runs out around Jan 2 with about 16 days without stock. Amazon ads spent $232 in the last 14 days; consider pausing them.",
+        "zh": "Salt Cedar Eau de Parfum 30 ml：建议先订购 72 件，预计1月2日左右售罄，预计缺货约 16 天。最近14天 Amazon 广告花费 $232；建议考虑暂停。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-NO-12",
+          "ad-TW-NO-12-TikTok-Shop"
+        ],
+        "en": "Night Orchid Travel Spray 12 ml: suggested order 108 units, since it runs out around Jan 11 with about 7 days without stock. Its TikTok Shop ads spent $138 in 14 days while it is about to run out; consider pausing them.",
+        "zh": "Night Orchid Travel Spray 12 ml：建议订购 108 件，预计1月11日左右售罄，预计缺货约 7 天。即将售罄时，其 TikTok Shop 广告最近14天仍花费 $138；建议考虑暂停。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-SL-12"
+        ],
+        "en": "Sun Linen Travel Spray 12 ml sold 0 units on Amazon in the last 7 days, when about 10 were expected. Check whether the listing is down.",
+        "zh": "Sun Linen Travel Spray 12 ml 最近7天在 Amazon 售出 0 件，预计约 10 件。请检查商品页面是否已下架。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-PE-06",
+          "ad-TW-PE-06-TikTok-Shop"
+        ],
+        "en": "Plum Ember Roll-On 6 ml sold 2 units on TikTok Shop in the last 7 days, when about 12 were expected. Check the listing first, since its TikTok Shop ads still spent $93 in the last 14 days.",
+        "zh": "Plum Ember Roll-On 6 ml 最近7天在 TikTok Shop 只售出 2 件，预计约 12 件。请先检查商品页面，因为其 TikTok Shop 广告最近14天仍花费 $93。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-VR-06"
+        ],
+        "en": "Velvet Rye Roll-On 6 ml has 150 units left. Order 108 units now to stay in stock.",
+        "zh": "Velvet Rye Roll-On 6 ml 目前剩余 150 件。请现在订购 108 件，以免缺货。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-FH-12-Amazon"
+        ],
+        "en": "Amazon ads for Fig Harbor Travel Spray 12 ml lost $55 in the last 14 days. Ads cost 118% of ad sales, against a break-even of 64%.",
+        "zh": "Fig Harbor Travel Spray 12 ml 的 Amazon 广告最近14天亏损 $55。广告费占广告销售额的 118%，盈亏平衡点为 64%。"
+      }
+    ],
+    "writtenBy": "anthropic",
+    "attempts": 1,
+    "rejected": [],
+    "leftOut": [
+      {
+        "id": "gap-TikTok-Shop-2026-12-16",
+        "priority": "watch",
+        "en": "The TikTok Shop file has no sales for Dec 16, so last week's TikTok Shop total is probably too low.",
+        "zh": "TikTok Shop 文件缺少12月16日的销售数据，因此上周该渠道的总额可能偏低。"
+      },
+      {
+        "id": "ad-TW-SL-30-TikTok-Shop",
+        "priority": "watch",
+        "en": "TikTok Shop ads for Sun Linen Eau de Parfum 30 ml lost $32 in the last 14 days. Ads cost 97% of ad sales, and break-even is 69%.",
+        "zh": "Sun Linen Eau de Parfum 30 ml 的 TikTok Shop 广告最近14天亏损 $32。广告费占广告销售额的 97%，盈亏平衡点为 69%。"
+      }
+    ]
+  },
+  {
+    "headline_en": "Check the Plum Ember and Sun Linen listings, and reorder Salt Cedar and Night Orchid before they run out.",
+    "headline_zh": "请检查 Plum Ember 和 Sun Linen 的商品页面，并在 Salt Cedar 和 Night Orchid 售罄前补货。",
+    "items": [
+      {
+        "fact_ids": [
+          "stock-TW-SC-30",
+          "ad-TW-SC-30-Amazon"
+        ],
+        "en": "Salt Cedar Eau de Parfum 30 ml should run out around Jan 2, with about 16 days without stock after a 28-day order; suggested order is 72 units. Its Amazon ads spent $232 in the last 14 days while it is about to run out, so consider pausing them.",
+        "zh": "Salt Cedar Eau de Parfum 30 ml 预计1月2日左右售罄，新订单需要 28 天到货，预计缺货约 16 天；建议订购 72 件。其 Amazon 广告最近14天仍花费 $232，而该产品即将售罄，建议考虑暂停。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-NO-12",
+          "ad-TW-NO-12-TikTok-Shop"
+        ],
+        "en": "Night Orchid Travel Spray 12 ml should run out around Jan 11, with about 7 days without stock after a 28-day order; suggested order is 108 units. Its TikTok Shop ads spent $138 in the last 14 days while it is about to run out, so consider pausing them.",
+        "zh": "Night Orchid Travel Spray 12 ml 预计1月11日左右售罄，新订单需要 28 天到货，预计缺货约 7 天；建议订购 108 件。其 TikTok Shop 广告最近14天仍花费 $138，而该产品即将售罄，建议考虑暂停。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-PE-06",
+          "ad-TW-PE-06-TikTok-Shop"
+        ],
+        "en": "Plum Ember Roll-On 6 ml sold 2 units on TikTok Shop in the last 7 days, when about 12 were expected; check first whether the listing is down. Its TikTok Shop ads are still running and cost $93 in the last 14 days.",
+        "zh": "Plum Ember Roll-On 6 ml 最近7天在 TikTok Shop 只售出 2 件，预计约 12 件；请先检查商品页面是否已下架。其 TikTok Shop 广告仍在投放，最近14天花费 $93。"
+      },
+      {
+        "fact_ids": [
+          "drop-TW-SL-12"
+        ],
+        "en": "Sun Linen Travel Spray 12 ml sold 0 units on Amazon in the last 7 days, when about 10 were expected. Check if the listing is down.",
+        "zh": "Sun Linen Travel Spray 12 ml 最近7天在 Amazon 只售出 0 件，预计约 10 件。请检查商品页面是否已下架。"
+      },
+      {
+        "fact_ids": [
+          "stock-TW-VR-06"
+        ],
+        "en": "Order 108 units of Velvet Rye Roll-On 6 ml now to stay in stock. It has 150 units left.",
+        "zh": "请现在订购 108 件 Velvet Rye Roll-On 6 ml，以免缺货。目前剩余 150 件。"
+      },
+      {
+        "fact_ids": [
+          "ad-TW-FH-12-Amazon"
+        ],
+        "en": "Amazon ads for Fig Harbor Travel Spray 12 ml lost $55 in the last 14 days. Ads cost 118% of ad sales, and break-even is 64%.",
+        "zh": "Fig Harbor Travel Spray 12 ml 的 Amazon 广告最近14天亏损 $55。广告费占广告销售额的 118%，盈亏平衡点为 64%。"
+      },
+      {
+        "fact_ids": [
+          "gap-TikTok-Shop-2026-12-16"
+        ],
+        "en": "The TikTok Shop file has no sales for Dec 16, so last week's TikTok Shop total is probably too low.",
+        "zh": "TikTok Shop 文件缺少12月16日的销售数据，因此上周该渠道的总额可能偏低。"
+      }
+    ],
+    "writtenBy": "anthropic",
+    "attempts": 1,
+    "rejected": [],
+    "leftOut": [
+      {
+        "id": "ad-TW-SL-30-TikTok-Shop",
+        "priority": "watch",
+        "en": "TikTok Shop ads for Sun Linen Eau de Parfum 30 ml lost $32 in the last 14 days. Ads cost 97% of ad sales, and break-even is 69%.",
+        "zh": "Sun Linen Eau de Parfum 30 ml 的 TikTok Shop 广告最近14天亏损 $32。广告费占广告销售额的 97%，盈亏平衡点为 69%。"
+      }
+    ]
+  }
+]

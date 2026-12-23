@@ -1,0 +1,25 @@
+{
+  "name": "restock-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily sales, stock and ad report with demand forecasting and a checked AI brief",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.ts",
+    "report": "node --disable-warning=ExperimentalWarning src/run.ts",
+    "test-forecast": "node --disable-warning=ExperimentalWarning src/test-forecast.ts",
+    "test-ai": "node --disable-warning=ExperimentalWarning src/test-ai.ts",
+    "make-data": "node --disable-warning=ExperimentalWarning src/make-data.ts",
+    "typecheck": "tsc",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "openai": "^7.80.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^7.1.0"
+  }
+}

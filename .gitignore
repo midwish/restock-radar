@@ -1,0 +1,6 @@
+.env
+node_modules/
+out/
+*.db
+*.db-journal
+.DS_Store
